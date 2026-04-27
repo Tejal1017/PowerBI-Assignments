@@ -13,7 +13,7 @@ This repository contains my Power BI assignment focused on DAX (Data Analysis Ex
 - Power BI report understanding
 
 ## 👩‍💻 Author
-Tejal Kadam
+Tejal Kadam | Data Analytics Intern
 
 ## 📁 Purpose
 This project is part of my Data Analytics learning and internship training.
